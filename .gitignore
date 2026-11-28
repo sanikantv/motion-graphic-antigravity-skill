@@ -1,0 +1,4 @@
+.DS_Store
+motion-studio/
+node_modules/
+*.zip

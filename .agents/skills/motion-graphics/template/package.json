@@ -1,0 +1,29 @@
+{
+  "name": "motion-studio",
+  "version": "1.0.0",
+  "description": "Motion graphics studio (Remotion). Edit src/theme.ts + src/video.ts, then render.",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "studio": "remotion studio",
+    "storyboard": "remotion still Storyboard out/storyboard.png",
+    "thumb": "remotion still Thumbnail out/thumbnail.png",
+    "render": "remotion render Main out/video.mp4 --crf=18",
+    "render:audio": "remotion render Main out/audio.wav --codec=wav",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.541",
+    "@remotion/google-fonts": "4.0.541",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.541"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}
