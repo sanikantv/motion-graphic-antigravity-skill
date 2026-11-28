@@ -21,6 +21,9 @@ Other words you can type:
   new video       start the next one (keeps your brand look)
   install         install the skill for every project (not just this folder)
 
+Easiest: copy the prompt in INSTALL-PROMPT.md into any AI agent (Antigravity, Claude Code,
+Codex, Cursor). It downloads, installs and sets up everything for you.
+
 Install for every project yourself (needs Node.js):
   node install.mjs            Antigravity
   node install.mjs --all      Antigravity + Claude Code + Codex + Cursor
